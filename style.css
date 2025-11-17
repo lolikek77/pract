@@ -1,0 +1,28 @@
+h4
+{
+    color: #FF0043;
+}
+
+button
+{
+    background-color: #FF0043;
+    color: #fff;
+}
+
+a
+{
+    color: #00194A;
+}
+
+.container
+{
+   background-color: #00194A;
+    width: 30rem;
+    height: 8rem;     
+}
+
+div
+{
+text-align: center;
+color: #fff;
+}
